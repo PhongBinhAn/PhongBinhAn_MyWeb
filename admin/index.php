@@ -1,4 +1,10 @@
 <?php
+if (!defined('PROJECT_ROOT')) {
+    define('PROJECT_ROOT', dirname(__DIR__));
+}
+if (!defined('BASE_URL')) {
+    define('BASE_URL', '/PhongBinhAn_MyWeb');
+}
 require_once __DIR__ . "/../controllers/admin/DashboardController.php";
 require_once __DIR__ . "/../controllers/admin/CategoryController.php";
 require_once __DIR__ . "/../controllers/admin/BrandController.php";
